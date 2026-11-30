@@ -31,4 +31,4 @@ Trabalho principalmente com React e TypeScript, mas minha experiência também p
 
 ## Contato
 
-[LinkedIn](www.linkedin.com/in/felipe2t) · [Email](mailto:contato.feliperossetto@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/felipe2t) · [Email](mailto:contato.feliperossetto@gmail.com)
